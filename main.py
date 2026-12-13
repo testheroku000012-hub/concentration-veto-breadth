@@ -54,14 +54,14 @@ A_MAX_AGE = 5000
 
 # Tier B: guardrail filler probes, pace-gated.
 B_STAKE = 20_000_000
-B_MIN_BUYERS = 14
-B_MIN_TRADES = 20
+B_MIN_BUYERS = 18
+B_MIN_TRADES = 26
 B_REAL_LO = 4 * SOL
 B_REAL_HI = 40 * SOL
-B_TOP1 = 0.32
-B_BUY_SELL = 1.6
-B_PEAK_FRAC = 0.80
-TARGET_DISTINCT = 24
+B_TOP1 = 0.22
+B_BUY_SELL = 2.2
+B_PEAK_FRAC = 0.85
+TARGET_DISTINCT = 22
 
 # Exits and scaling, shared shape, tier B tighter.
 STOP = 0.88
